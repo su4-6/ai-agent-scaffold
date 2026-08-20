@@ -1,0 +1,10 @@
+📝 核心提交类型（最常用）
+类型	       英文全称	         含义（什么时候用）
+feat	   Feature	         新增功能（新特性、新业务逻辑）
+fix	       Bug Fix	         修复 Bug（修补线上或测试环境的缺陷）
+docs	   Documentation     仅文档变更（修改 README、注释、API 文档等）
+style	   Code Style	     代码格式调整（不影响代码运行的变动，如空格、缩进、末尾分号，不是 CSS 样式修改）
+refactor   Code Refactoring	 代码重构（既不是修 Bug 也不是加功能，只是优化代码结构，如重命名变量、抽取公共方法）
+perf	   Performance	     性能优化（提升性能的代码改动，如算法优化、懒加载）
+test	   Testing	         增加测试（添加缺失的测试用例或修正已有测试）
+chore	   Chore	         构建/工具变动（不涉及业务代码，如修改构建脚本、依赖更新、CI 配置）
