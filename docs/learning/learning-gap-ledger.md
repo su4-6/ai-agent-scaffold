@@ -7,5 +7,7 @@
 | GAP-001 | 01 | 六模块、Maven 聚合与依赖关系 | 待复习 | 02 | 已口述聚合与依赖，以及六模块职责；Day 02 闭卷抽查 |
 | GAP-002 | 01 | JDK 运行时、编译目标与 Maven 工具链 | 待复习 | 02 | 本人同一终端截图证据完成；能指出 Maven 主要查看 JAVA_HOME，并已学习 PATH/JAVA_HOME 四步排查链；Day 02 闭卷抽查 |
 | GAP-003 | 01 | Lombok 注解处理与构建环境兼容 | 待复习 | 04 | 已正确口述代码生成作用，并列出依赖、注解处理、编译插件和 JDK 兼容排查；Day 04 复习 |
+| GAP-004 | 02 | Spring AI、LangChain4j 与模型服务的角色和调用链 | 待复习 | 03 | 两套最小调用链及对象组织差异已口述通过；Day 03 抽查 |
+| GAP-005 | 02 | `dependencyManagement`、BOM、Maven 仓库与模块 `<dependencies>` 的区别 | 待复习 | 03 | 已复述“app 声明依赖 → BOM 查询版本 → Maven 仓库下载 JAR”，并理解 `type=pom`/`scope=import` 用于导入版本表；Day 03 抽查 |
 
 状态使用：`待诊断`、`学习中`、`待复习`、`已验证完成`。
