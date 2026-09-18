@@ -19,7 +19,7 @@ agent/*.yml
 
 作用：把“配置里的 Agent 描述”变成“程序里可执行的 Runner”。
 
-当前证据：Day 02 已用 Spring AI 和 LangChain4j 完成 GLM-4.7 的真实调用。两者当前均为阻塞式完整返回：调用方等待整个回答完成，控制台才显示文本；YAML、Armory 和 Runner 仍是待学习的参考设计。
+当前证据：Day 02 已用 Spring AI 和 LangChain4j 完成 GLM-4.7 的真实调用。Day 03 又以 Spring AI + MiMo + 百度 MCP 跑通工具链：模型决定调用 AIsearch，`ToolCallback` 经 `McpSyncClient` 让 MCP Server 执行搜索，结果回到模型形成最终回答。当前均为阻塞式完整返回：调用方等待整个回答完成，控制台才显示文本；YAML、Armory 和 Runner 仍是待学习的参考设计。
 
 ## 主线二：一次对话请求（参考最终设计）
 
@@ -48,8 +48,8 @@ ChatRequestDTO
 | `types` | 通用响应、异常、常量 | 各层共同使用的基础定义 |
 | `app` | Spring Boot 启动与配置 | 启动装配的触发位置 |
 
-## 当前可讲版本（Day 02）
+## 当前可讲版本（Day 03）
 
-“这是一个准备把 Agent 配置化和可运行化的 Java 脚手架。当前我已验证 Java 可以用 Spring AI 通过 OpenAI 兼容接口调用 GLM-4.7；完整项目后续会继续把 YAML 装配成 Runner，再由 HTTP/SSE 对外提供多 Agent 对话。”
+“这是一个帮助快速搭建智能体的 Java 脚手架。当前我已验证 Spring AI 接入 MiMo，并通过百度 MCP 调用 AIsearch；模型负责决定工具，MCP Server 负责执行。完整项目后续会继续把 YAML 装配成 Runner，再由 HTTP/SSE 对外提供多 Agent 对话。”
 
 这段只对应当前真实进度，不能提前说已经完成 Runner、MCP 或 SSE。

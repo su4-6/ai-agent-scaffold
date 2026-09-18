@@ -9,5 +9,6 @@
 | GAP-003 | 01 | Lombok 注解处理与构建环境兼容 | 待复习 | 04 | 已正确口述代码生成作用，并列出依赖、注解处理、编译插件和 JDK 兼容排查；Day 04 复习 |
 | GAP-004 | 02 | Spring AI、LangChain4j 与模型服务的角色和调用链 | 待复习 | 03 | 两套最小调用链及对象组织差异已口述通过；Day 03 抽查 |
 | GAP-005 | 02 | `dependencyManagement`、BOM、Maven 仓库与模块 `<dependencies>` 的区别 | 待复习 | 03 | 已复述“app 声明依赖 → BOM 查询版本 → Maven 仓库下载 JAR”，并理解 `type=pom`/`scope=import` 用于导入版本表；Day 03 抽查 |
+| GAP-006 | 03 | LangChain4j MCP Beta API 与 MiMo 工具调用兼容 | 意向后续深度 | 未定 | 已知参考 `.tools(sseMcpClient())` 不等于当前官方 MCP Provider 路径；真实调用失败但未为排障重复消耗模型额度。后续需要时先做本地/脱敏协议定位。 |
 
 状态使用：`待诊断`、`学习中`、`待复习`、`已验证完成`。

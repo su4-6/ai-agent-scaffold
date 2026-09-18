@@ -8,5 +8,7 @@
 | IMP-002 | Day 01 / `agent/day-01` | 学习者同一项目终端截图显示：`java -version` 与 Maven 3.9.16 均使用 Microsoft JDK 17.0.20；POM 目标为 Java 17。教练后台进程的 JDK 21/26 属于另一进程环境 | 学习者实际构建终端不存在 Java/Maven JDK 不一致；不同进程环境仍不可混作证据 | 采用实际终端的 Microsoft JDK 17，不为旧诊断强切 JDK 21；后续构建证据均来自同一终端 | 同一终端的 Java、Maven 与 POM 目标均为 17，截图已留存 | 已验证完成 |
 | IMP-003 | Day 01 / `agent/day-01` | 早期教练进程使用 Maven JDK 26 时在 `ResponseCode` 的 Lombok 构造器处失败；当前学习者终端统一为 Microsoft JDK 17 后，在相关源码和编译插件配置未改变的情况下六模块 `BUILD SUCCESS` | 新 JDK 与旧编译插件/Lombok 注解处理存在兼容风险；此前阻断已消失 | 保持学习者构建终端使用 JDK 17，不修改 `ResponseCode`；将环境兼容视为最可能原因，但不夸大为唯一已证明原因 | `mvn -DskipTests package` 六模块成功，截图已留存 | 已验证完成 |
 | IMP-004 | Day 01 / `agent/day-01` | JDK 17 重新构建仍报告旧资源/编译插件的未知参数警告，但六模块成功 | 构建配置陈旧且可能影响新 JDK | Day 01 只记录，不扩大为插件升级；后续单独评估最小版本调整 | 构建警告消失且行为不变 | 待规划 |
+| IMP-005 | Day 03 / `agent/day-03` | 两份临时 MCP Tool 示例和一份 Sequential 示例含远程 MCP 凭证及不受控远程服务配置 | 凭证泄露及未知权限/费用风险；不能作为可重复学习证据 | 已整体移除临时远程示例；真实百度配置改为本机环境变量。Spring AI + 百度 MCP + MiMo 已成功联调；旧密钥的服务端撤销仍由学习者自行确认 | 学习代码、文档与控制台不保存密钥；Spring AI 控制台出现工具清单和最终回答 | 部分已验证 |
+| IMP-006 | Day 03 / `agent/day-03` | `2-2` 的 LangChain4j Tool 示例将 Spring MCP Client 直接传给 `.tools(...)`；学习仓库改为官方 `McpToolProvider` 后能编译，但真实 `assistant.chat(...)` 失败 | 教程结构可阅读，但不能据此宣称当前 LangChain4j MCP 已完成真实联调 | 保留为 C 类框架兼容深度；如后续需要，先输出脱敏根因并用本地工具或最小请求定位，不直接重复付费调用 | 有根因、协议与真实工具执行证据后再调整状态 | 待规划 |
 
 状态使用：`待确认`、`待规划`、`实施中`、`已验证完成`、`不处理（说明原因）`。

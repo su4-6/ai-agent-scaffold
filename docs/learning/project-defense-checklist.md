@@ -11,15 +11,15 @@
 
 | 时间 | 必须能讲清 | 当前状态 |
 |---|---|---|
-| Day 03 | 项目目标、六模块、模型框架与模型提供商边界 | 待完成 |
+| Day 03 | 项目目标、六模块、模型框架与模型提供商边界 | 已完成：Spring AI + 百度 MCP + MiMo 真实工具链跑通；学习者能区分已完成 MCP/工作流与后续 YAML 配置化能力 |
 | Day 12 | YAML 如何装配为 Runner；Armory 为什么存在 | 待完成 |
 | Day 17 | HTTP 请求如何经过 Session/Event 形成普通响应或 SSE | 待完成 |
 | Day 18 | 完整演示、设计取舍、失败边界和个人证据 | 待完成 |
 
-## 当前项目话术（Day 02，真实进度版）
+## 当前项目话术（Day 03，真实进度版）
 
-“我在学习并逐步实现一个 Java AI Agent 脚手架。它的目标是将 Agent、模型和工作流从硬编码转为配置化装配。当前我已分别用 Spring AI 和 LangChain4j 完成 GLM-4.7 的 OpenAI 兼容调用、环境变量读取和真实请求验证；当前调用是等待完整回答的阻塞式模式，后续会通过 HTTP/SSE 处理流式展示；Armory、Runner、MCP 和 HTTP/SSE 链路正在按参考项目逐步实现与验证。”
+“我在学习并逐步实现一个 Java AI Agent 脚手架。它的目标是把 Agent、模型和工作流从硬编码转为配置化装配。当前我已用 Spring AI 接入 MiMo，并通过 SSE 连通本人配置的百度 MCP：模型先决定调用 AIsearch，Spring AI 通过 ToolCallback 和 MCP Client 执行搜索，结果再交回模型生成回答。我也学习了 Sequential、Parallel、Loop 三种工作流，以及 Runner、Session、Content、Event 的最小执行关系。YAML 自动装配、Armory 和 HTTP/SSE 业务入口仍是后续实现目标。”
 
 ## 当前下一项
 
-Day 02 内容验收完成。下一次在 Day 03 从项目总览切入 Tool、MCP、Runner、Session、Event 和三种工作流；开始前先做两分钟项目主线复述。
+Day 04 从 YAML 配置表、配置对象与自动加载切入；开始时复习 Day 03 的项目主线与工具调用链。

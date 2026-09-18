@@ -116,6 +116,14 @@
             <artifactId>langchain4j-core</artifactId>
         </dependency>
 
+        <!-- LangChain4j 自己的 MCP Client / ToolProvider 适配层。 -->
+        <dependency>
+            <groupId>dev.langchain4j</groupId>
+            <artifactId>langchain4j-mcp</artifactId>
+            <!-- 当前项目的 LangChain4j 1.4.0 BOM 对应 MCP beta10。显式写出便于 IDEA 解析。 -->
+            <version>1.4.0-beta10</version>
+        </dependency>
+
         <dependency>
             <groupId>dev.langchain4j</groupId>
             <artifactId>langchain4j-open-ai</artifactId>
